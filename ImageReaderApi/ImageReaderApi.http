@@ -1,0 +1,6 @@
+@ImageReaderApi_HostAddress = http://localhost:5062
+
+GET {{ImageReaderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
